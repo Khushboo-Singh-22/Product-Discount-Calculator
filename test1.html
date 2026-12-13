@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Discount Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            width: 380px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4b5fc7;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Product Discount Calculator</h2>
+
+    <form method="post" action="text1.php">
+
+        <label>Enter 1st Product Name:</label>
+        <input type="text" name="p1" required>
+
+        <label>Enter 1st Product Price:</label>
+        <input type="number" name="price1" min="0.01" step="0.01" required>
+
+        <label>Enter 2nd Product Name:</label>
+        <input type="text" name="p2" required>
+
+        <label>Enter 2nd Product Price:</label>
+        <input type="number" name="price2" min="0.01" step="0.01" required>
+
+        <label>Enter 3rd Product Name:</label>
+        <input type="text" name="p3" required>
+
+        <label>Enter 3rd Product Price:</label>
+        <input type="number" name="price3" min="0.01" step="0.01" required>
+
+        <label>Do you have Coupon? (0 or 1)</label>
+        <input type="number" name="p4" min="0" max="1" step="1" required>
+
+        <button type="submit">Calculate Discount</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
